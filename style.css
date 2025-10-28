@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background: black:
+}
+.container {
+    width: 400px;
+    margin: 100px auto;
+    background: pink;
+    padding: 10px 0;
+}
+
+form{
+    border-bottom: 1px solid black;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+form input {
+    font-size: 24px;
+    width: 100%;
+    margin: 0 15px 0 0;
+    border: none;
+    outline: none;
+}
+
+form button {
+    background: yellowgreen;
+    color: white;
+    padding: 5px 15px;
+    border: none;
+    outline: none;
+}
+
+.todos {
+    list-style: none;
+}
+
+.todos li {
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 22px;
+    border-bottom: 1px solid black;
+    cursor: pointer;
+}
+
+.completed {
+    color: #aaa;
+    
+}
+
+.completed span {
+    text-decoration: line-through;
+}
