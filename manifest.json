@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Fi TDL",
+  "version": "1.0.0",
+  "description": "Manage tasks quickly right in your browser. Clean green UI, data saved automatically.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Todo List",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  }
+}
+
